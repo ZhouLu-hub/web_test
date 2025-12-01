@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>畅销书籍排行榜</title>
+		<style>
+			.head{
+				font-size: 16px;
+				background-color: #518700;
+				line-height: 30px;
+				text-indent: 1em;
+				color: white;
+				margin-bottom: 0px;
+			}
+			.head .image1{
+				background-image: url("source/bang.png"); 
+				background-repeat: no-repeat;   /* 禁止重复 */
+				background-position: center;    /* 背景图居中 */
+				background-size: contain;       /* 自适应容器大小 */
+ 				width: 30px;                    /* 背景图容器宽度 */
+				height: 30px;                   /* 背景图容器高度 */ 
+				display: inline-block;          /* 与文字同行显示 */
+				vertical-align: middle;         /* 垂直居中对齐 */
+				margin-left: 5px;               /* 与“排行”文字间距 */
+			}
+			.background{
+				width: 70%;
+				margin-left: auto;
+				margin-right: auto;
+			}
+			.main{
+				font-size: 12px;
+				background-color: #518700;
+				line-height: 38px;
+				color: #1a66b3;
+				background:linear-gradient(to bottom,#F9FBCB,#F8F8F3);
+				margin-top: 0px;
+
+			}
+				
+			.main a{
+				text-decoration: none;
+			}
+			.main a:hover{
+				text-decoration: underline;
+			}
+			dd .image2{
+				background-image: url("source/1.png");
+				background-repeat: no-repeat;   /* 禁止重复 */
+				background-position: center;    /* 背景图居中 */
+				background-size: contain;       /* 自适应容器大小 */
+				width: 20px;                    /* 背景图容器宽度 */
+				height: 20px;                   /* 背景图容器高度 */ 
+				display: inline-block;          /* 与文字同行显示 */
+				vertical-align: middle;         /* 垂直居中对齐 */
+				margin-right: 5px;               /* 与“排行”文字间距 */
+			}
+			dd .image3{
+				background-image: url("source/2.png");
+				background-repeat: no-repeat;   /* 禁止重复 */
+				background-position: center;    /* 背景图居中 */
+				background-size: contain;       /* 自适应容器大小 */
+				width: 20px;                    /* 背景图容器宽度 */
+				height: 20px;                   /* 背景图容器高度 */ 
+				display: inline-block;          /* 与文字同行显示 */
+				vertical-align: middle;         /* 垂直居中对齐 */
+				margin-right: 5px;               /* 与“排行”文字间距 */
+			}
+			dd .image4{
+				background-image: url("source/3.png");
+				background-repeat: no-repeat;   /* 禁止重复 */
+				background-position: center;    /* 背景图居中 */
+				background-size: contain;       /* 自适应容器大小 */
+				width: 20px;                    /* 背景图容器宽度 */
+				height: 20px;                   /* 背景图容器高度 */ 
+				display: inline-block;          /* 与文字同行显示 */
+				vertical-align: middle;         /* 垂直居中对齐 */
+				margin-right: 5px;               /* 与“排行”文字间距 */
+			}
+			dd .order{
+				background-color: green;
+				color: white;
+				width: 18px;  
+				height: 18px;
+				line-height: 18px;
+				text-align: center;
+				display: inline-block;          /* 与文字同行显示 */
+				vertical-align: middle;         /* 垂直居中对齐 */
+				margin-right: 5px;               /* 与“排行”文字间距 */
+			}
+		</style>
+	</head>
+	<body>
+		<div class="background">
+			<div class="head">
+				畅销书排行<span class="image1"></span>
+				
+			</div>
+			<div >
+				<dl class="main">
+					<dd><span class="image2"></span><a href="https://book.douban.com/subject/3622904/">不抱怨的世界</a></dd>
+					<dd><span class="image3"></span><a href="https://book.douban.com/subject/3622904/">遇见未知的自己</a></dd>
+					<dd><span class="image4"></span><a href="https://book.douban.com/subject/3622904/">活法</a></dd>
+					<dd><span class="order">4</span><a href="https://book.douban.com/subject/3622904/">高效能人士的七个习惯</a></dd>
+					<dd><span class="order">5</span><a href="https://book.douban.com/subject/3622904/">被迫强大</a></dd>
+					<dd><span class="order">6</span><a href="https://book.douban.com/subject/3622904/">遇见心想事成的自己</a></dd>
+					<dd><span class="order">7</span><a href="https://book.douban.com/subject/3622904/">世界上最伟大的推销员</a></dd>
+					<dd><span class="order">8</span><a href="https://book.douban.com/subject/3622904/">我的成功可以复制</a></dd>
+					<dd><span class="order">9</span><a href="https://book.douban.com/subject/3622904/">少有人走的路</a></dd>
+					<dd><span class="order">10</span><a href="https://book.douban.com/subject/3622904/">活出全新的自己</a></dd>
+				</dl>
+			</div>
+		</div>
+	</body>
+</html>
