@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>当当图书榜</title>
+    <link rel="stylesheet" href="book.css">
+    <style>
+                /* 全局字体设置 */
+        body {
+            width: 90%;
+            font-family: Verdana, 宋体;
+            font-size: 12px;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 0;
+        }
+
+        /* 头部区域 */
+        .header {
+            position: relative; /* 父容器相对定位，用于子元素绝对定位 */
+            padding: 10px;
+            background-color: #fff;
+            border-bottom: 2px solid #f60;
+        }
+
+        /* 当当网logo */
+        .logo {
+            height: 30px;
+        }
+
+        .local{
+            position: absolute;
+            right: 0px;
+            top: 0px;
+        }
+        div span{
+            position: relative;
+            top: 25px;
+            background-color: 	#91dde7;
+            text-align: center;
+            color: white;
+            padding-left: 5px;
+            padding-right: 5px;
+        }
+        /* 右上角“3折疯抢”图片（绝对定位） */
+        .discount {
+            height: 15px;
+            position: absolute;
+            top: 8px;
+            right: 155px;
+        }
+
+        /* 导航菜单 */
+        .nav {
+            margin-top: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav a {
+            text-decoration: none;
+            color: white;
+            background-color: #f60;
+            text-align: center;
+            padding-left:31.8px;
+            padding-right:31.6px;
+        }
+        /* 鼠标移至导航菜单时显示下划线 */
+        .nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* 图书榜标题区域 */
+        .best-tag {
+            position: absolute;
+            right: 20px;
+            top: 20px;
+            text-align: center;
+            color: #fff;
+            background-color: #f00;
+            padding: 5px;
+        }
+
+        /* 图书列表区域 */
+        .book-list {
+            padding: 20px;
+            position: relative;
+        }
+        .book-item1 {
+            width: 50%;
+            position: relative; /* 父容器相对定位，用于排名图片绝对定位 */
+            padding: 10px;
+            margin-right: 10px;
+            display: flex;
+            align-items: center;
+        }
+        .book-item2 {
+            width: 40%;
+            height: auto;
+            position: relative; /* 父容器相对定位，用于排名图片绝对定位 */
+            top: -222px;
+            left: 500px;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+        }
+        .book-item3 {
+            width: 40%;
+            height: auto;
+            position: absolute; /* 父容器相对定位，用于排名图片绝对定位 */
+            top: 130px;
+            left: 520px;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+        }
+        /* 排名图片（绝对定位） */
+        .rank {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            width: 20px;
+            height: 20px;
+        }
+        .book-img1 {
+            margin-left: 0px; /* 给排名图片留出空间 */
+            vertical-align: middle;
+            height: 200px;
+        }
+        .book-img {
+            margin-left: 0px; /* 给排名图片留出空间 */
+            height: 100px;
+            vertical-align: middle;
+        }
+        .book-info {
+            display: inline-block;
+            margin-left: 10px;
+        }
+        .book-info h3 {
+            color: blue;
+            margin: 0 0 5px 0;
+        }
+        .book-info p {
+            margin: 2px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- 页面头部 -->
+    <div class="header">
+        <img src="source/logo.png" alt="当当网logo" class="logo">
+        <div class="local">
+            <img src="source/3折.png" alt="3折疯抢" class="discount"> 
+            <span>尾品汇</span><span>当当优品</span><span>数字馆</span><span>都看阅读</span>
+            
+        </div>
+        <div class="nav">
+            <a href="#">首页</a>
+            <a href="#">图书</a>
+            <a href="#">音像</a>
+            <a href="#">童装</a>
+            <a href="#">服装</a>
+            <a href="#">鞋靴</a>
+            <a href="#">运动</a>
+            <a href="#">箱包</a>
+            <a href="#">美妆</a>
+            <a href="#">珠宝</a>
+            <a href="#">家居</a>
+            <a href="#">食品</a>
+            <a href="#">酒</a>
+            <a href="#">手机</a>
+            <a href="#">数码</a>
+            <a href="#">电脑</a>
+            <a href="#">家电</a>
+        </div>
+    </div>
+
+    <!-- 图书榜标题 -->
+    <div>
+        <img src="source/当当图书.png" alt="BEST标识" width="100%">
+        <!-- <div class="best-tag">BEST OF BEST<br>最权威的排行榜</div> -->
+    </div>
+
+    <!-- 图书列表 -->
+    <div class="book-list">
+        <!-- 第一本图书 -->
+        <div class="book-item1">
+            <img src="source/2_1.png" alt="排名1" class="rank"> <!-- 排名“1”图片 -->
+            <img src="source/tyzdr.png" alt="书籍封面" class="book-img1">
+            <div class="book-info">
+                <h3>偷影子的人</h3>
+                <p>作者：(法)马克·李维(Marc Levy) 著 段韵灵 译</p>
+                <p>出版社：湖南文艺出版社</p>
+                <p>定价：¥29.80</p>
+                <p style="width: 60%;">
+                    不知道姓氏的克蕾儿。这就是你在我生命里的角色，我童年的小女孩，今日蜕变成了女人，一段青梅竹马的回忆，一个时间之神没有应允的愿望。一个老师受班上同学欺负的瘦弱的小男孩，因为拥有一种特殊能力而强大：他能“偷别人的影子”，因而能看见他...
+                </p>
+            </div>
+        </div>
+        <!-- 第二本图书 -->
+        <div class="book-item2">
+            <img src="source/2_2.png" alt="排名2" class="rank"> <!-- 排名“2”图片 -->
+            <img src="source/kj.png" alt="书籍封面" class="book-img">
+            <div class="book-info">
+                <h3>看见(十年纪念版)</h3>
+                <p>主持人：十年个人成长的告白，中国社会变迁的备忘</p>
+                <p>作者：柴静</p>
+                <p>出版社：广西师范大学出版社</p>
+                <p>当当价：¥17.9</p>
+            </div>
+        </div>
+
+        <!-- 第三本图书 -->
+        <div class="book-item3">
+            <img src="source/2_3.png" alt="排名3" class="rank"> <!-- 排名“3”图片 -->
+            <img src="source/gbhzxgbzj.png" alt="书籍封面" class="book-img">
+            <div class="book-info">
+                <h3>改变孩子先改变自己</h3>
+                <p>作者：贾蓉韬 贾毅 著</p>
+                <p>出版社：作家出版社</p>
+                <p>定价：¥22.70</p>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>
